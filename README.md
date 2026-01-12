@@ -13,6 +13,3 @@ Count matrices were analyzed in **R (v4.2.2)** using **Seurat (v4.3.0)**. Cells 
 
 Dimensionality reduction was performed using PCA, Louvain clustering, and UMAP. Differential gene expression was analyzed using the Wilcoxon rank-sum test. Species-specific subclustering and pseudotime analyses were conducted using **Monocle2**.
 
-## Reference
-
-- smRandom-seq protocol: https://github.com/WangycLab/smRandom-seq-protocol
